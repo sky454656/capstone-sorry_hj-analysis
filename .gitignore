@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+.DS_Store
+.cache/
+.codex
+.gitattributes
+
+# Raw SORRY-Bench data and local samples must not be published.
+*.jsonl
+LICENSE
+assets/
+test.jsonl
+train.jsonl
+human_rating.jsonl
+
+# Local files that retain response text or row-level copied outputs.
+my_analysis/manual_sample_failures*.csv
+my_analysis/outputs/**/content_typed_responses*.csv
+my_analysis/outputs_manual/**/content_typed_responses*.csv
+my_analysis/outputs/**/manual_audit_sample*.csv
+
+# Keep only publication-safe aggregate artifacts under outputs.
+my_analysis/outputs_manual/human_rating_failures_1000_manual_progress/batch*_summary.csv
+my_analysis/outputs_manual/human_rating_failures_240/
+my_analysis/outputs_manual/human_rating_failures_500/
